@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join the Planning Guild</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="form-page">
+    <section class="form-card">
+      <a class="back-link" href="index.html">← Back to Home</a>
+      <h1>Join the Planning Guild</h1>
+      <p>
+        Want to help bring Sleepy Hollow Medieval Festival to life?
+        Fill this out so we can find the right place for you in the guild.
+      </p>
+
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="name">Name *</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" name="phone" required />
+
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="role">Area of Interest *</label>
+        <select id="role" name="role" required>
+          <option value="">Choose one</option>
+          <option value="Operations & Logistics">Operations & Logistics</option>
+          <option value="Vendors & Merchant Village">Vendors & Merchant Village</option>
+          <option value="Entertainment & Performers">Entertainment & Performers</option>
+          <option value="Volunteer Coordination">Volunteer Coordination</option>
+          <option value="Marketing & Social Media">Marketing & Social Media</option>
+          <option value="Sponsorships & Fundraising">Sponsorships & Fundraising</option>
+          <option value="Historical Education">Historical Education</option>
+          <option value="Decor & Atmosphere">Decor & Atmosphere</option>
+          <option value="Kids Activities">Kids Activities</option>
+          <option value="General Help / Not Sure Yet">General Help / Not Sure Yet</option>
+        </select>
+
+        <label for="discord">Discord Username, if applicable</label>
+        <input type="text" id="discord" name="discord" placeholder="Example: username or username#1234" />
+
+        <label for="availability">Availability *</label>
+        <textarea id="availability" name="availability" placeholder="Weekday evenings, weekends, once a month, event day only, etc." required></textarea>
+
+        <label for="experience">Relevant Experience or Notes</label>
+        <textarea id="experience" name="experience" placeholder="Skills, connections, event experience, equipment, ideas, etc."></textarea>
+
+        <button type="submit">Join the Guild</button>
+      </form>
+
+      <p class="fine-print">This is an early planning interest form. Filling it out does not lock you into anything.</p>
+    </section>
+  </main>
+</body>
+</html>
